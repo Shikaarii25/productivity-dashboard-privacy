@@ -1,4 +1,4 @@
-# Privacy Policy for Productivity Dashboard
+# Privacy Policy for FocusTrove – Productivity Dashboard & Focus Timer
 
 **Effective Date:** November 27, 2026
 
